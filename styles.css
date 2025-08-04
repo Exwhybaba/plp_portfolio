@@ -1,0 +1,154 @@
+body {
+    font-family: 'Poppins', 'Roboto', 'Segoe UI', sans-serif;
+    background-image: url('background/abstract-luxury-gradient-blue-background-smooth-dark-blue-with-black-vignette-studio-banner.jpg'), url('background/background-image.jpeg');
+    background-position: right bottom, left top;
+    background-repeat: no-repeat, repeat;
+    background-size: cover;
+    height: 600px;
+    margin: 0;
+}
+
+.nav-link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    background-color: #2C3E50;
+    color: white;  
+    font-size: 14px;
+    
+      
+}
+
+
+
+.menu-list{
+    display: flex;
+    gap: 20px;
+    
+}
+
+.menu-list a,
+.profile-name {
+    color: white;              
+    text-decoration: none; 
+    font-size:18px ;    
+}
+
+.profile-name {
+font-size: 32px;
+font-weight: bold;
+letter-spacing: 2px;
+
+}
+
+.menu-list a:hover {
+    color: #f1c40f;            
+}
+
+.hero{
+    color: white;
+    margin-top: 150px;
+}
+
+.title-me, h1{
+    text-align: center;
+    font-size: px;
+}
+
+.prof_title{
+    margin-top: -30px;
+}
+
+.identity, p{
+    font-size: 30px;
+}
+
+.my-name{
+    font-size: 45px;
+}
+
+.btn-contact{
+    display: inline-block;
+    padding: 15px 25px;
+    font-size: 24px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    outline: none;
+    color: #fff;
+    background-color: #04AA6D;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 9px #999;
+}
+
+.button:hover {background-color: #3e8e41}
+
+.button:active {
+  background-color: #3e8e41;
+  box-shadow: 0 5px #666;
+  transform: translateY(4px);
+}
+
+
+
+.profile-image {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.about-me, .skill-me{
+    margin-top: 200px;
+    color: black;
+    text-align: left;
+}
+
+.about-me{
+    display: flex;
+    justify-content: flex-start;
+}
+
+.descript-me{
+    width: 900px;
+    height: 400px;
+    padding: 10px;
+    margin-left: 50px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.descript-me, p{
+    font-size: 22px;
+}
+
+.descript-me, h1{
+    font-size: 34px;
+}
+
+.skill-me, p{
+    text-align: center;
+}
+
+.skill-me{
+    margin-top: -5px;
+    width: 900px;
+    height: 400px;
+    padding: 10px;
+    margin-left: 135px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.tech-domain{
+    display: flex;
+    justify-content: space-between;
+}
+
+.technical p, .domain p{
+    font-size: 14px;
+}
